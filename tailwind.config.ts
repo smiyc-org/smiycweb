@@ -8,40 +8,37 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: {
-          50:  '#FFF4EE',
-          100: '#FFE4D0',
-          200: '#FFC9A8',
-          300: '#FFA575',
-          400: '#FF7640',
-          500: '#F4622A',
-          600: '#E04A18',
-          700: '#BB3A14',
-          800: '#963018',
-          900: '#7A2A18',
+        ink: {
+          950: '#070A10',
+          900: '#0B0E14',
+          800: '#11151F',
+          700: '#151B28',
+          600: '#1E2635',
+          500: '#2A3447',
         },
-        navy: {
-          50:  '#EFF4FF',
-          100: '#DBE8FF',
-          600: '#2B5FA8',
-          700: '#1E4D8C',
-          800: '#163B6E',
-          900: '#0E2A52',
+        line: '#1E2635',
+        accent: {
+          DEFAULT: '#FF6B2C',
+          dim: '#C2410C',
+          glow: 'rgba(255, 107, 44, 0.15)',
         },
-        warm: {
-          50:  '#FFFBF7',
-          100: '#FFF5EC',
-          200: '#FFE8D0',
-          300: '#FFD4A8',
+        term: {
+          green: '#4ADE80',
+          amber: '#FBBF24',
+          red:   '#F87171',
+          blue:  '#60A5FA',
+          cyan:  '#22D3EE',
+        },
+        fg: {
+          DEFAULT: '#E6EAF2',
+          muted:   '#8B94A7',
+          faint:   '#4B5468',
         },
       },
       fontFamily: {
-        heading: ['var(--font-poppins)', 'sans-serif'],
-        body:    ['var(--font-inter)',   'sans-serif'],
-      },
-      boxShadow: {
-        warm: '0 4px 24px 0 rgba(244, 98, 42, 0.10)',
-        card: '0 2px 16px 0 rgba(14, 42, 82, 0.08)',
+        display: ['var(--font-grotesk)', 'sans-serif'],
+        mono:    ['var(--font-jbmono)', 'monospace'],
+        body:    ['var(--font-inter)', 'sans-serif'],
       },
     },
   },
